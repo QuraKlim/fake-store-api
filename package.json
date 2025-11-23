@@ -1,0 +1,26 @@
+{
+  "name": "fake-store-api",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/QuraKlim/fake-store-api#readme",
+  "bugs": {
+    "url": "https://github.com/QuraKlim/fake-store-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/QuraKlim/fake-store-api.git"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "node-fetch": "^3.3.2",
+    "cors": "^2.8.5"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
